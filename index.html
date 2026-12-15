@@ -203,14 +203,14 @@
         <section id='overview'>
             <h2>Overview</h2>
             <p>
-                For our project, we wanted to explore what factors duing a collegiate education lead to the highest level of success immidiatley after graduation. To do this, we chose to measure 'post graduate success' by the 
-                amount of money they recieve as a salary directly after graduation. We wanted to look at several different academic factors such as GPA, field of study, education level, internship experience, university ranking,
+                For our project, we wanted to explore what factors during a collegiate education lead to the highest level of success immediately after graduation. To do this, we chose to measure 'post graduate success' by the 
+                amount of money they receive as a salary directly after graduation. We wanted to look at several different academic factors such as GPA, field of study, education level, internship experience, university ranking,
                 and other areas and see which correlate the highest with a large salary.
             </p>
             <p>
-                We took a public education dataset that looks across several collegiate levels: bachelor's, master's, PhD, and a fourth 'diploma' category. While it is not clear what this diploma category represents, after analying 
-                the data we believe that is is below a bachelor's degree, mainly due to it scoring lower than bachelors in many measures. Our initial hypotheses was that GPA would have the largest effect on post graudation success and we
-                started with our vizualizations here. However, this did not show a very high correlation and we decided to look at what other factors may play a role. After further viuzualizations and running a random forest regression, 
+                We took a public education dataset that looks across several collegiate levels: bachelor's, master's, PhD, and a fourth 'diploma' category. While it is not clear what this diploma category represents, after analyzing 
+                the data we believe that is is below a bachelor's degree, mainly due to it scoring lower than bachelors in many measures. Our initial hypotheses was that GPA would have the largest effect on post graduation success and we
+                started with our visualizations here. However, this did not show a very high correlation and we decided to look at what other factors may play a role. After further visualizations and running a random forest regression, 
                 it became clear that the level of education was the most important factor in salary. While the GPA and university rankings also factor in to a lesser extent, predominantly having a master's or Phd will secure you a high 
                 paying job out of college; no matter the field of study.
             </p>
@@ -219,12 +219,12 @@
         <section id='methodology'>
             <h2>Dataset and Methodology</h2>
             <p>
-                Our research comes from a dataset with over 300,00 responses. The data is an aggregation of anonymised international students.
+                Our research comes from a dataset with over 300,00 responses. The data is an aggregation of anonymise international students.
             </p>
             <ul>
                 <li><strong>Data Source:</strong> Data comes from a public dataset taken from Kaggle and can be viewed <a href='https://www.kaggle.com/datasets/quackquackrp/international-graduates-employment-dataset'>here.</a></li>
-                <li><strong>Preprocessing:</strong> Removaling all datapoints without a salary. These were most commonly seen with people who were continuing thier education or makred as unemployed. This reduced the dataset by half.</li>
-                <li><strong>Tools Used:</strong> Data was proccessed and vizualized in Ptyhon and the website was created using HTML.</li>
+                <li><strong>Preprocessing:</strong> Removing all datapoints without a salary. These were most commonly seen with people who were continuing thier education or marked as unemployed. This reduced the dataset by half.</li>
+                <li><strong>Tools Used:</strong> Data was processed and visualized in Python and the website was created using HTML.</li>
             </ul>
         </section>
 
@@ -233,9 +233,9 @@
             <h2>Visualizations</h2>
             <h3>Relationship between GPA and Salary</h3>
             <p>
-                In this vizualizaiton you can see what each student made coming out of college, seperated by GPA and education level. You can filter the specific education levle by selecting the field in the legend and view specific data points 
-                by hovering over them. This graph shows why our initial hypothsis was not an adequite explination for post graduate success. This scatterplot clearly shows that there is a gulf between education levels irregardless of GPA, with 
-                the PhD and master's students dominating the top range and the bachelor's and diploma students gathering towards the bottom. There is a odd jump in the data seen at all levels at the 3.5 GPA mark, we belive this is an artifact 
+                In this visualization you can see what each student made coming out of college, separated by GPA and education level. You can filter the specific education level by selecting the field in the legend and view specific data points 
+                by hovering over them. This graph shows why our initial hypothesis was not an adequate explanation for post graduate success. This scatter plot clearly shows that there is a gulf between education levels irregardless of GPA, with 
+                the PhD and master's students dominating the top range and the bachelor's and diploma students gathering towards the bottom. There is a odd jump in the data seen at all levels at the 3.5 GPA mark, we believe this is an artifact 
                 from several datasets being stitched together.
             </p>
             <iframe
@@ -246,8 +246,8 @@
                 allowfullscreen>
             </iframe>
             <p>
-                After we realized that GPA did not factor into salary as much as we hypothesised, we wanted to test if having an internship of being a part of a specific field of study provided higher returns than others. We created a violin plot
-                to see how the different areas of study comapred to each other. You can hover over the data to recive more specific and can filter out education levles by selecting the legend. The width of the "violin" shows how many datapoints share
+                After we realized that GPA did not factor into salary as much as we hypothesized, we wanted to test if having an internship of being a part of a specific field of study provided higher returns than others. We created a violin plot
+                to see how the different areas of study compared to each other. You can hover over the data to receive more specific and can filter out education levels by selecting the legend. The width of the "violin" shows how many datapoints share
                 the sama salary band. While there are some minute differences across majors, there is a far greater divide seen between the actual education levels as opposed to the areas of study. Additionally,  on average having an
                 internship provides a boost to income across the board. 
             </p>
@@ -259,8 +259,8 @@
                 allowfullscreen>
             </iframe>
             <p>
-                We wanted to create a vizualization that directly compared education level to salary, as our GPA vizualizaiton led us to belive that this may be a more important factor. Shown below, there is a clear divide in the salaries
-                of students in differnet stages of their academic careers. PhD students make the most at an average of $87,000; followed up with master's students who make an average of $58,000; bachelor's making an average of $42,000; and 
+                We wanted to create a visualization that directly compared education level to salary, as our GPA visualization led us to believe that this may be a more important factor. Shown below, there is a clear divide in the salaries
+                of students in different stages of their academic careers. PhD students make the most at an average of $87,000; followed up with master's students who make an average of $58,000; bachelor's making an average of $42,000; and 
                 diploma students sit at the bottom with an average of $33,000. You can hover over the bars to see a more detailed breakdown of each education level's earnings, and the individual points can also be selected to see the values of
                 the outlying points.
             </p>
@@ -284,11 +284,11 @@
         </section>
 
 <section id='findings'>
-            <h2>Findings and Conlcusion</h2>
+            <h2>Findings and Conclusion</h2>
             <p>
-                It is clear from our research that your level of education plays the largest role in having a high-paying job on graduation. This is seen in the trends of our vizualizations and confirmed through a regression model. Alongside this, having an internship and
-                attending a prestigeous universtiy proide boosts to income as well. While the data may lead some to belive that GPA is not important for success after graduation, we would argue that this may not be the case. While you would make similar amounts of money amongst 
-                people with the same degree as you; to get into the higher levels of education (such as a master's or PhD) you would need a high GPA for admissions. It could be argued then that to maximise your earnings after you graduate your GPA is the most important factor. This 
+                It is clear from our research that your level of education plays the largest role in having a high-paying job on graduation. This is seen in the trends of our visualizations and confirmed through a regression model. Alongside this, having an internship and
+                attending a prestigious university provide boosts to income as well. While the data may lead some to believe that GPA is not important for success after graduation, we would argue that this may not be the case. While you would make similar amounts of money amongst 
+                people with the same degree as you; to get into the higher levels of education (such as a master's or PhD) you would need a high GPA for admissions. It could be argued then that to maximize your earnings after you graduate your GPA is the most important factor. This 
                 cannot be easily determined with out dataset as we do not know if datapoints come from the same students, showing a path through education, or are simply different students aggregated together.
             </p>
         </section>
