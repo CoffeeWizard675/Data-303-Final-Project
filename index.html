@@ -3,7 +3,7 @@
 <head>
     <meta charset='UTF-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1.0'>
-    <title>Education and Employment Outcomes | Data 303 Project</title>
+    <title>Education and Employment Outcomes | Data 303 Final Project</title>
     <style>
         :root {
             --primary-color: #004E38;
@@ -229,7 +229,7 @@
         </section>
 
         <!-- Double check later as it is copy-pasted from below -->
-        <section id='Education'>
+        <section id='vizualizaiton'>
             <h2>Visualizations</h2>
             <h3>Relationship between GPA and Salary</h3>
             <p>
@@ -245,7 +245,10 @@
                 allowfullscreen>
             </iframe>
             <p>
-                After we realized that GPA did not factor into salary as much as we hypothesised, we wanted to test if having an internship of being a part of a specific field of study provided higher returns than others.
+                After we realized that GPA did not factor into salary as much as we hypothesised, we wanted to test if having an internship of being a part of a specific field of study provided higher returns than others. We created a violin plot
+                to see how the different areas of study comapred to each other. You can hover over the data to recive more specific and can filter out education levles by selecting the legend. The width of the "violin" shows how many datapoints share
+                the sama salary band. While there are some minute differences across majors, there is a far greater divide seen between the actual education levels as opposed to the areas of study. Additionally,  on average having an
+                internship provides a boost to income across the board. 
             </p>
             <iframe
                 class='viz-frame'
@@ -268,7 +271,8 @@
                 allowfullscreen>
             </iframe>
             <p>
-                We also ran a regression to see which values had the highest level of correlation to salary.
+                We also ran a regression to see which values had the highest level of correlation to salary. The model confirms our findings, with the highest importance being seen in having a PhD or master's degree and followed up by GPA to a lesser degree.
+                The importance is determined by how much each feature reduces the "impurity" or how much each factor weights into the model's splits. 
             </p>
             <img
                 class='viz-frame'
@@ -276,29 +280,33 @@
                 alt='Regression on factors for high salaries'
                 style='width: 100%; height: auto;'
                 loading='lazy'>
+        </section>
+
+<section id='findings'>
+            <h2>Findings and Conlcusion</h2>
             <p>
-                <a href='GPA_and_salary_by_education.html' target='_blank' rel='noopener'>
-                    Open the interactive visualization in a new tab
-                </a>
+                It is clear from our research that your level of education plays the largest role in having a high-paying job on graduation. This is seen in the trends of our vizualizations and confirmed through a regression model. Alongside this, having an internship and
+                attending a prestigeous universtiy proide boosts to income as well. While the data may lead some to belive that GPA is not important for success after graduation, we would argue that this may not be the case. While you would make similar amounts of money amongst 
+                people with the same degree as you; to get into the higher levels of education (such as a master's or PhD) you would need a high GPA for admissions. It could be argued then that to maximise your earnings after you graduate your GPA is the most important factor. This 
+                cannot be easily determined with out dataset as we do not know if datapoints come from the same students, showing a path through education, or are simply different students aggregated together.
             </p>
         </section>
 
         <section id='sources'>
             <h2>Sources and Notes</h2>
             <p>
-                Information and data used in this project were sourced from the local project repository. 
-                The analysis was conducted as part of the Data 303 course requirements.
+                Data collected from quackquack (2023). International Graduates Employment data (Version 1.0). Kaggle. <a href='//www.kaggle.com/datasets/quackquackrp/international-graduates-employment-dataset/data'>www.kaggle.com/datasets/quackquackrp/international-graduates-employment-dataset/data</a>.
             </p>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Data 303 Final Project | Built for Educational Purposes</p>
+        <p>2026 Data 303 Final Project | Alexander Deas and Gordon Chapman</p>
     </footer>
 
     <script>
         // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^='#']').forEach(anchor => {
+        document.querySelectorAll("a[href^='#']").forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
                 document.querySelector(this.getAttribute('href')).scrollIntoView({
