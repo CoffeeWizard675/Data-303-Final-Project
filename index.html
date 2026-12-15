@@ -27,48 +27,6 @@
             padding: 0;
         }
 
-        /* Navigation */
-        nav {
-            background-color: var(--primary-color);
-            color: var(--white);
-            padding: 1rem 0;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-
-        .nav-container {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 2rem;
-        }
-
-        .nav-links {
-            list-style: none;
-            display: flex;
-            margin: 0;
-            padding: 0;
-        }
-
-        .nav-links li {
-            margin-left: 1.5rem;
-        }
-
-        .nav-links a {
-            color: var(--white);
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: color 0.3s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--accent-color);
-        }
-
         /* Layout */
         header {
             background: var(--primary-color);
@@ -181,26 +139,14 @@
 </head>
 <body>
 
-    <nav>
-        <div class='nav-container'>
-            <div class='nav-brand'><strong>Data 303 Project</strong></div>
-            <ul class='nav-links'>
-                <li><a href='#overview'>Overview</a></li>
-                <li><a href='#methodology'>Methodology</a></li>
-                <li><a href='#visualizations'>Visualizations</a></li>
-                <li><a href='#findings'>Findings</a></li>
-                <li><a href='#sources'>Sources</a></li>
-            </ul>
-        </div>
-    </nav>
-
     <header>
-        <h1>Education and Employment Outcomes</h1>
-        <p>How Education Factors affect Post Graduation Success.</p>
+        <h1>Education and Employment Outcomes:</h1>
+        <p>How Education Factors Affect Post Graduation Success</p>
     </header>
 
+<!-- Overview -->
     <main>
-        <section id='overview'>
+        <section>
             <h2>Overview</h2>
             <p>
                 For our project, we wanted to explore what factors during a collegiate education lead to the highest level of success immediately after graduation. To do this, we chose to measure 'post graduate success' by the 
@@ -216,7 +162,8 @@
             </p>
         </section>
 
-        <section id='methodology'>
+<!-- Dataset -->
+        <section>
             <h2>Dataset and Methodology</h2>
             <p>
                 Our research comes from a dataset with over 300,00 responses. The data is an aggregation of anonymise international students.
@@ -228,8 +175,9 @@
             </ul>
         </section>
 
-        <!-- Double check later as it is copy-pasted from below -->
-        <section id='visualizations'>
+
+<!-- Visualizations -->
+        <section>
             <h2>Visualizations</h2>
             <h3>Relationship between GPA and Salary</h3>
             <p>
@@ -241,10 +189,11 @@
             <iframe
                 class='viz-frame'
                 src='GPA_and_salary_by_education.html'
-                title='Interactive distribution of education levels by internship experience'
                 loading='lazy'
                 allowfullscreen>
             </iframe>
+            <!-- V2 -->
+            <h3> Do other factors play a role?</h3>
             <p>
                 After we realized that GPA did not factor into salary as much as we hypothesized, we wanted to test if having an internship or being a part of a specific field of study provided higher returns than others. We created a violin plot
                 to see how the different areas of study compared to each other. You can hover over the data to receive more specific and can filter out education levels by selecting the legend. The width of the "violin" shows how many datapoints share
@@ -254,10 +203,11 @@
             <iframe
                 class='viz-frame'
                 src='Salary_by_experience_field_and_education.html'
-                title='Interactive distribution of education levels by internship experience'
                 loading='lazy'
                 allowfullscreen>
             </iframe>
+            <!-- V3 -->
+            <h3> Directly comparing Education Level and Salary</h3>
             <p>
                 We wanted to create a visualization that directly compared education level to salary, as our GPA visualization led us to believe that this may be a more important factor. Shown below, there is a clear divide in the salaries
                 of students in different stages of their academic careers. PhD students make the most at an average of $87,000; followed up with master's students who make an average of $58,000; bachelor's making an average of $42,000; and 
@@ -267,10 +217,11 @@
             <iframe
                 class='viz-frame'
                 src='Salary_by_education_level.html'
-                title='Interactive distribution of education levels by internship experience'
                 loading='lazy'
                 allowfullscreen>
             </iframe>
+            <!-- I4 -->
+            <h3> Regression to confirm findings</h3>
             <p>
                 We also ran a regression to see which values had the highest level of correlation to salary. The model confirms our findings, with the highest importance being seen in having a PhD or master's degree and followed up by GPA to a lesser degree.
                 The importance is determined by how much each feature reduces the "impurity" or how much each factor weights into the model's splits. 
@@ -279,11 +230,11 @@
                 class='viz-frame'
                 src='Regression_on_factors_for_high_salaries.png'
                 alt='Regression on factors for high salaries'
-                style='width: 100%; height: auto;'
                 loading='lazy'>
         </section>
 
-<section id='findings'>
+<!-- Conclusion -->
+        <section>
             <h2>Findings and Conclusion</h2>
             <p>
                 It is clear from our research that your level of education plays the largest role in having a high-paying job on graduation. This is seen in the trends of our visualizations and confirmed through a regression model. Alongside this, having an internship and
@@ -293,8 +244,9 @@
             </p>
         </section>
 
-        <section id='sources'>
-            <h2>Sources and Notes</h2>
+<!-- Sources -->
+        <section>
+            <h2>Sources</h2>
             <p>
                 Data collected from quackquack (2023). International Graduates Employment data (Version 1.0). Kaggle. <a href='//www.kaggle.com/datasets/quackquackrp/international-graduates-employment-dataset/data'>www.kaggle.com/datasets/quackquackrp/international-graduates-employment-dataset/data</a>.
             </p>
@@ -305,17 +257,6 @@
         <p>2026 Data 303 Final Project | Alexander Deas and Gordon Chapman</p>
     </footer>
 
-    <script>
-        // Smooth scrolling for navigation links
-        document.querySelectorAll("a[href^='#']").forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-    </script>
 
 </body>
 </html>
