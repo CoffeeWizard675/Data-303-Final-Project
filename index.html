@@ -202,19 +202,22 @@
         <section id="overview">
             <h2>Overview</h2>
             <p>
-                This project looks at how opst graduate success (determied by salay in dollars) is effected by several education factors. We look at GPA, level of degree, 
+                This project looks at how post graduate success (determied by salay in dollars) is effected by several education factors. We look at GPA, level of degree,
+                field of study, and several other factors. We are looking for which factor or factors play the largets role in success after graudation.
+            </p>
+            <p>
+                Our initial hypotheses was that GPA would have the largest effect on post graudation success.
             </p>
         </section>
 
         <section id="methodology">
             <h2>Dataset and Methodology</h2>
             <p>
-                The study utilizes a cleaned dataset comprising information on employment status, education level, 
-                and other relevant demographic metrics.
+                Our research comes from a dataset with over 300,00 responses. The data is an aggregation of anonymised international students.
             </p>
             <ul>
-                <li><strong>Data Source:</strong> Public dataset taken from Kaggle.</li>
-                <li><strong>Preprocessing:</strong> Removal of non-relevant categories (e.g., 'Unemployed' and 'Continuing Education' for specific segments) and filtering by education level.</li>
+                <li><strong>Data Source:</strong> Data comes from a public dataset taken from Kaggle and can be viewed <a href="https://www.kaggle.com/datasets/quackquackrp/international-graduates-employment-dataset">here.</a></li>
+                <li><strong>Preprocessing:</strong> Removaling all datapoints without a salary. These were most commonly seen with people who were continuing thier education or makred as unemployed. This reduced the dataset by half.</li>
                 <li><strong>Tools Used:</strong> Python, Pandas, and Jupyter Notebooks for data manipulation and exploratory analysis.</li>
             </ul>
         </section>
@@ -250,13 +253,13 @@
             </p>
             <iframe
                 class="viz-frame"
-                src="GPA_by_experience_field_and_education.html"
+                src="GPA_and_salary_by_education.html"
                 title="Interactive distribution of education levels by internship experience"
                 loading="lazy"
                 allowfullscreen>
             </iframe>
             <p>
-                <a href="GPA_by_experience_field_and_education.html" target="_blank" rel="noopener">
+                <a href="GPA_and_salary_by_education.html" target="_blank" rel="noopener">
                     Open the interactive visualization in a new tab
                 </a>
             </p>
